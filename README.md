@@ -26,13 +26,6 @@ chelsea fan, reader, gym regular.
 
 **[qdrant](https://github.com/qdrant/qdrant)** · vector database, 35k stars<br>
 merged a fix to [reject empty sparse vector names](https://github.com/qdrant/qdrant/pull/11743) when adding a vector to an existing collection, checked before the change reaches consensus.
-
-**[typespec](https://github.com/microsoft/typespec)** · microsoft's api description language, 6k stars · in review<br>
-fixes to the python client generator: [declare typeddict subclasses with total=false](https://github.com/microsoft/typespec/pull/12641) (approved) and [keep containers from dict access attached](https://github.com/microsoft/typespec/pull/12644).
-
-**[rocketride](https://github.com/rocketride-org/rocketride-server)** · open source ai agent runtime, 20k stars · in review<br>
-[6 pull requests](https://github.com/rocketride-org/rocketride-server/pulls?q=is%3Apr+author%3Abinnguyenx) across the vector store nodes (weaviate, chroma, elasticsearch) and the ai runtime, including a [cpu fallback when cuda can't run the model](https://github.com/rocketride-org/rocketride-server/pull/3492).
-
 ## projects
 
 **[cranial](https://github.com/binnguyenx/hack-princeton)** · built at hackprinceton<br>
