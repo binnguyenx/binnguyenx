@@ -22,13 +22,15 @@ backend engineer building distributed systems and the infra ai agents run on, de
 
 chelsea fan, reader, gym regular.
 
-## selected work
+## open source
+
+**[qdrant](https://github.com/qdrant/qdrant)** · vector database, 35k stars<br>
+merged a fix to [reject empty sparse vector names](https://github.com/qdrant/qdrant/pull/11743) when adding a vector to an existing collection, checked before the change reaches consensus.
+
+## projects
 
 **[cranial](https://github.com/binnguyenx/hack-princeton)** · built at hackprinceton<br>
 an ai-assisted 3d workspace for designing cranial implants. a langgraph deep agent on aws bedrock hands off to research and case-report subagents, measures with read-only tools, and waits for a human to approve every change. a 3d u-net on sagemaker predicts the missing bone (mean dice 0.811 on held-out cases).
-
-**[qdrant](https://github.com/qdrant/qdrant)** · open source contributor<br>
-merged a fix to a 35k-star vector database: [reject empty sparse vector names](https://github.com/qdrant/qdrant/pull/11743) when adding a vector to an existing collection, checked before the change reaches consensus.
 
 ## tech
 
