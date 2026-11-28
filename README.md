@@ -34,8 +34,12 @@ an ai-assisted 3d workspace for designing cranial implants. a langgraph deep age
 ## tech
 
 ```text
-go · python · typescript
-fastapi · langgraph
-postgresql · redis
-docker · kubernetes · aws · linux
+languages   go · python · typescript · rust · sql
+backend     gin · gorm · fastapi · sqlalchemy · pydantic · celery
+ai / ml     langgraph · langchain · deep agents · aws bedrock · gemini
+            pytorch · monai · scikit-learn · xgboost · sentence-transformers · ray · mlflow
+data        postgresql · pgvector · mysql · redis · kafka
+frontend    react · react native · expo · vue · three.js · vite · tailwind
+infra       docker · kubernetes · aws sagemaker · prometheus · grafana · github actions · linux
+testing     pytest · vitest · playwright
 ```
