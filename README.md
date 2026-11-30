@@ -26,6 +26,10 @@ chelsea fan, reader, gym regular.
 
 **[qdrant](https://github.com/qdrant/qdrant)** · vector database, 35k stars<br>
 merged a fix to [reject empty sparse vector names](https://github.com/qdrant/qdrant/pull/11743) when adding a vector to an existing collection, checked before the change reaches consensus.
+
+**[typespec](https://github.com/microsoft/typespec)** · microsoft's api description language, 6k stars<br>
+merged a fix to the python client generator so [typeddict subclasses are declared with total=false](https://github.com/microsoft/typespec/pull/12641), with unit tests.
+
 ## projects
 
 **[cranial](https://github.com/binnguyenx/hack-princeton)** · built at hackprinceton<br>
@@ -34,12 +38,9 @@ an ai-assisted 3d workspace for designing cranial implants. a langgraph deep age
 ## tech
 
 ```text
-languages   go · python · typescript · rust · sql
-backend     gin · gorm · fastapi · sqlalchemy · pydantic · celery
-ai / ml     langgraph · langchain · deep agents · aws bedrock · gemini
-            pytorch · monai · scikit-learn · xgboost · sentence-transformers · ray · mlflow
-data        postgresql · pgvector · mysql · redis · kafka
-frontend    react · react native · expo · vue · three.js · vite · tailwind
-infra       docker · kubernetes · aws sagemaker · prometheus · grafana · github actions · linux
-testing     pytest · vitest · playwright
+go · python · typescript · rust
+fastapi · gin · react
+langgraph · langchain · aws bedrock · pytorch
+postgresql · pgvector · redis · kafka
+docker · kubernetes · aws · prometheus
 ```
