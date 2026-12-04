@@ -28,7 +28,9 @@ chelsea fan, reader, gym regular.
 merged a fix to [reject empty sparse vector names](https://github.com/qdrant/qdrant/pull/11743) when adding a vector to an existing collection, checked before the change reaches consensus.
 
 **[celery](https://github.com/celery/celery)** · distributed task queue, 29k stars<br>
-merged a fix so [only the part that completes a chord restores its group](https://github.com/celery/celery/pull/11176) on key-value backends (memcached, dynamodb), turning O(n²) work per chord into O(n).
+merged 2 fixes:
+- [only the part that completes a chord restores its group](https://github.com/celery/celery/pull/11176) on key-value backends (memcached, dynamodb), turning O(n²) work per chord into O(n).
+- [the redis result consumer reads pending pub/sub replies before subscribing](https://github.com/celery/celery/pull/11200), so apps that send tasks without waiting no longer leak a channel per task (6,000 kept → 1).
 
 **[typespec](https://github.com/microsoft/typespec)** · microsoft's api description language, 6k stars<br>
 merged a fix to the python client generator so [typeddict subclasses are declared with total=false](https://github.com/microsoft/typespec/pull/12641), with unit tests.
