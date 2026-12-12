@@ -32,11 +32,16 @@ merged 2 fixes:
 - [only the part that completes a chord restores its group](https://github.com/celery/celery/pull/11176) on key-value backends (memcached, dynamodb), turning O(n²) work per chord into O(n).
 - [the redis result consumer reads pending pub/sub replies before subscribing](https://github.com/celery/celery/pull/11200), so apps that send tasks without waiting no longer leak a channel per task (6,000 kept → 1).
 
+**[redis-py](https://github.com/redis/redis-py)** · redis python client, 14k stars<br>
+merged a fix so [blocking commands wait for their block time plus socket_timeout](https://github.com/redis/redis-py/pull/4727) (blpop, xread, wait…) instead of timing out on the client before the server replies, on sync, async and cluster clients.
+
 **[typespec](https://github.com/microsoft/typespec)** · microsoft's api description language, 6k stars<br>
 merged a fix to the python client generator so [typeddict subclasses are declared with total=false](https://github.com/microsoft/typespec/pull/12641), with unit tests.
 
 **[blazingmq](https://github.com/bloomberg/blazingmq)** · bloomberg's message queue, 3k stars<br>
-merged a fix so the confirm message iterator [rejects headers that declare zero words per message](https://github.com/bloomberg/blazingmq/pull/1928) up front, matching the ack and reject iterators.
+merged 2 changes:
+- [unified the ack, reject and confirm message iterators](https://github.com/bloomberg/blazingmq/pull/1929) into one c++ class template, with no changes to existing tests (−92 lines net).
+- a fix so the confirm iterator [rejects headers that declare zero words per message](https://github.com/bloomberg/blazingmq/pull/1928) up front, matching the ack and reject iterators.
 
 ## projects
 
