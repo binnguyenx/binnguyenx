@@ -24,24 +24,24 @@ chelsea fan, reader, gym regular.
 
 ## open source
 
-**[redis-py](https://github.com/redis/redis-py)** · redis python client, 14k stars<br>
-merged a fix for a 3-year-old issue so [blocking commands wait for their block time plus socket_timeout](https://github.com/redis/redis-py/pull/4727) (blpop, xread, wait…) instead of timing out on the client before the server replies, on sync, async and cluster clients.
+**[redis-py](https://github.com/redis/redis-py)** · redis python client · 14k ★
+- [blocking commands (blpop, xread…) no longer time out before the server replies](https://github.com/redis/redis-py/pull/4727). fixed a 3-year-old issue.
 
-**[celery](https://github.com/celery/celery)** · distributed task queue, 29k stars<br>
-merged 2 fixes:
-- [only the part that completes a chord restores its group](https://github.com/celery/celery/pull/11176) on key-value backends (memcached, dynamodb), turning O(n²) work per chord into O(n).
-- [the redis result consumer reads pending pub/sub replies before subscribing](https://github.com/celery/celery/pull/11200), so apps that send tasks without waiting no longer leak a channel per task (6,000 kept → 1).
+**[celery](https://github.com/celery/celery)** · distributed task queue · 29k ★
+- [chords restore their group once instead of once per task](https://github.com/celery/celery/pull/11176): O(n²) → O(n)
+- [redis result consumer no longer leaks a channel per task](https://github.com/celery/celery/pull/11200): 6,000 → 1
 
-**[blazingmq](https://github.com/bloomberg/blazingmq)** · bloomberg's message queue, 3k stars<br>
-merged 2 changes:
-- [unified the ack, reject and confirm message iterators](https://github.com/bloomberg/blazingmq/pull/1929) into one c++ class template, with no changes to existing tests (−92 lines net).
-- a fix so the confirm iterator [rejects headers that declare zero words per message](https://github.com/bloomberg/blazingmq/pull/1928) up front, matching the ack and reject iterators.
+**[blazingmq](https://github.com/bloomberg/blazingmq)** · bloomberg's message queue · 3k ★
+- [unified 3 message iterators into one c++ template](https://github.com/bloomberg/blazingmq/pull/1929), −92 lines
+- [confirm iterator rejects malformed headers up front](https://github.com/bloomberg/blazingmq/pull/1928)
 
-**[qdrant](https://github.com/qdrant/qdrant)** · vector database, 35k stars<br>
-merged a fix to [reject empty sparse vector names](https://github.com/qdrant/qdrant/pull/11743) when adding a vector to an existing collection, checked before the change reaches consensus.
+**[qdrant](https://github.com/qdrant/qdrant)** · vector database · 35k ★
+- [reject empty sparse vector names](https://github.com/qdrant/qdrant/pull/11743) before they reach consensus
 
-**[typespec](https://github.com/microsoft/typespec)** · microsoft's api description language, 6k stars<br>
-merged a fix to the python client generator so [typeddict subclasses are declared with total=false](https://github.com/microsoft/typespec/pull/12641), with unit tests.
+**[typespec](https://github.com/microsoft/typespec)** · microsoft's api description language · 6k ★
+- [python models declare typeddict subclasses with total=false](https://github.com/microsoft/typespec/pull/12641)
+- [python models keep containers from dict access attached](https://github.com/microsoft/typespec/pull/12644)
+- [python rest examples keep values for renamed body params](https://github.com/microsoft/typespec/pull/12688)
 
 ## projects
 
