@@ -16,7 +16,7 @@
 
 ## about
 
-> swe @ viettel solutions.
+> previously swe intern @ viettel.
 
 backend engineer building distributed systems and the infra ai agents run on, dependable enough for production. i love open source: read the source, file the issue, send the pr.
 
@@ -44,15 +44,15 @@ chelsea fan, reader, gym regular.
 
 ## projects
 
-**[cranial](https://github.com/binnguyenx/hack-princeton)** · built at hackprinceton<br>
-an ai-assisted 3d workspace for designing cranial implants. a langgraph deep agent on aws bedrock hands off to research and case-report subagents, measures with read-only tools, and waits for a human to approve every change. a 3d u-net on sagemaker predicts the missing bone (mean dice 0.811 on held-out cases).
+**[cranial](https://github.com/binnguyenx/hack-princeton)** · ai workspace for designing cranial implants · hackprinceton
+- langgraph agent on aws bedrock with research and case-report subagents; a human approves every change
+- 3d u-net on sagemaker predicts the missing bone: 0.811 mean dice on held-out cases
 
 ## tech
 
 ```text
-go · python · typescript · rust · c++
-fastapi · gin · react
-langgraph · langchain · aws bedrock · pytorch
-postgresql · pgvector · redis · kafka
-docker · kubernetes · aws · prometheus
+python · c++ · rust · c · java · javascript · sql · bash
+django · celery · rabbitmq · redis · postgresql · grpc · raft · opentelemetry
+aws · kubernetes · docker · ci/cd · linux
+llm agents · rag · qwen
 ```
