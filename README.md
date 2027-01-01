@@ -24,14 +24,14 @@ chelsea fan, reader, gym regular.
 
 ## open source
 
-10 merged pull requests across 5 projects.
+11 merged pull requests across 5 projects.
 
 **[redis-py](https://github.com/redis/redis-py)** · redis python client · 14k ★ · [1 merged](https://github.com/redis/redis-py/pulls?q=is%3Apr+is%3Amerged+author%3Abinnguyenx)
 - [blocking commands (blpop, xread…) no longer time out before the server replies](https://github.com/redis/redis-py/pull/4727). fixed a 3-year-old issue.
 
 **[celery](https://github.com/celery/celery)** · distributed task queue · 29k ★ · [2 merged](https://github.com/celery/celery/pulls?q=is%3Apr+is%3Amerged+author%3Abinnguyenx)
-- [chords restore their group once instead of once per task](https://github.com/celery/celery/pull/11176): O(n²) → O(n)
-- [redis result consumer no longer leaks a channel per task](https://github.com/celery/celery/pull/11200): 6,000 → 1
+- [chords restore their group once instead of once per task](https://github.com/celery/celery/pull/11176): 22x faster on 2,000-task groups (40 s → 1.9 s, memcached)
+- [redis result consumer no longer leaks a channel per task](https://github.com/celery/celery/pull/11200): 20,000 → 1
 
 **[blazingmq](https://github.com/bloomberg/blazingmq)** · bloomberg's message queue · 3k ★ · [3 merged](https://github.com/bloomberg/blazingmq/pulls?q=is%3Apr+is%3Amerged+author%3Abinnguyenx)
 - unified 5 message iterators into 2 c++ templates ([#1929](https://github.com/bloomberg/blazingmq/pull/1929), [#1971](https://github.com/bloomberg/blazingmq/pull/1971)), with no changes to existing tests
@@ -39,7 +39,8 @@ chelsea fan, reader, gym regular.
 **[qdrant](https://github.com/qdrant/qdrant)** · vector database · 36k ★ · [1 merged](https://github.com/qdrant/qdrant/pulls?q=is%3Apr+is%3Amerged+author%3Abinnguyenx)
 - [reject empty sparse vector names](https://github.com/qdrant/qdrant/pull/11743) before they reach consensus
 
-**[typespec](https://github.com/microsoft/typespec)** · microsoft's api description language · 6k ★ · [3 merged](https://github.com/microsoft/typespec/pulls?q=is%3Apr+is%3Amerged+author%3Abinnguyenx)
+**[typespec](https://github.com/microsoft/typespec)** · microsoft's api description language · 6k ★ · [4 merged](https://github.com/microsoft/typespec/pulls?q=is%3Apr+is%3Amerged+author%3Abinnguyenx)
+- [self-referencing models no longer crash the compiler with a stack overflow](https://github.com/microsoft/typespec/pull/12926)
 - [generated python models no longer silently drop edits to lists and dicts read by key](https://github.com/microsoft/typespec/pull/12644)
 
 ## projects
